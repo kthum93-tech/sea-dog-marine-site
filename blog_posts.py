@@ -9,7 +9,7 @@ POSTS = [
 "slug": "dock-piling-cleaning-guide",
 "title": "Dock Piling Cleaning in Tampa Bay: How It Works",
 "desc": "What grows on dock pilings, what it hides on wood and concrete, and how professional piling cleaning works in Pinellas, Hillsborough and Manatee counties.",
-"quick": "Dock piling cleaning removes barnacles, oysters and algae from the posts that hold up your dock, from the cap down through the tidal zone. The real payoff is not looks. Clean pilings let you see soft spots, borer damage and cracks before they turn into a piling replacement.",
+"quick": "Dock piling cleaning removes barnacles, oysters and algae from the posts that hold up your dock, from the cap down through the tidal zone and, with a diver, below the waterline. The real payoff is not looks. Clean pilings let you see soft spots, borer damage and cracks before they turn into a piling replacement.",
 "published": "",
 "modified": "",
 "img": "after.jpg", "links": ["piling-cleaning", "dock-cleaning"],
@@ -18,7 +18,7 @@ POSTS = [
 A piling has three zones, and each one collects something different.
 - Above high tide: algae, slime and mildew. This is where you look for soft wood, splits and checking at the top of the piling.
 - The tidal zone, between low and high tide: barnacles and oysters, often in thick clusters. Wood pilings usually wear here first, because the wood is wet, then dry, then wet again every day.
-- Below the low tide line: barnacles, oysters, sponges and soft growth over the part of the piling that never dries out.
+- Below the low tide line: barnacles, oysters, sponges and soft growth over the part of the piling that never dries out. This is the part a diver cleans and checks.
 Not sure what is on yours? Our guide to <a href="blog-barnacles-vs-oysters-seawall.html">barnacles vs. oysters</a> shows how to tell them apart.
 ## Wood pilings
 Many docks around St. Petersburg, Clearwater, Tampa and Bradenton sit on pressure treated wood pilings. Barnacles and oysters do not rot the wood, but they hide the early signs of trouble. The bigger threat is marine borers. Shipworms bore deep tunnels inside the wood and leave only small holes at the surface, so a piling can be badly weakened before it looks it. Boring isopods such as gribbles chew the outside of the wood, which is what gives an old piling that thin, hourglass shape near the waterline. Florida water stays warm enough for borers to work all year. Learn more in <a href="blog-marine-borers-dock-piling-rot.html">Marine Borers and Piling Rot</a>.
@@ -27,13 +27,14 @@ Concrete pilings last longer, but they are not maintenance free. Over time, salt
 ## How professional piling cleaning works
 - Look first. We check the pilings before we start, so we know which ones need extra care.
 - Remove the hard growth. Barnacles and oysters come off from the cap down through the tidal zone. The goal is to take the growth off without gouging the wood or chipping the concrete.
+- Go below the waterline. With our <a href="dive-services.html">dive services</a>, a diver cleans and checks pilings underwater too, not just the part you can reach from the dock.
 - Clean the caps and tops. Algae and slime come off the top of each piling.
 - Tell you what we found. You get condition notes on any soft spots or damage we see, so you know which pilings are fine and which need a closer look.
 We work from the dock, the shoreline or the water, depending on what your property needs. See our <a href="piling-cleaning.html">piling cleaning</a> service for what is included, or pair it with <a href="dock-cleaning.html">dock cleaning</a> on the same visit.
 ## Why DIY piling cleaning usually goes wrong
 - Pressure washers strip wood. A narrow tip held close to a treated piling can cut into the surface.
 - Barnacles cut. Scraping from a ladder or kayak is an easy way to get a deep cut, and health officials warn that open wounds exposed to warm salt or brackish water can pick up Vibrio infections.
-- You only clean what you can reach. Growth lower on the piling stays covered.
+- You only clean what you can reach. Growth below the waterline, where borers and cracks hide, stays covered.
 - Cleaners end up in the bay. Anything sprayed on a piling washes straight into the water.
 More on this in <a href="blog-diy-vs-professional-dock-cleaning.html">DIY vs. Professional Dock and Seawall Cleaning</a>.
 ## How often pilings need it
@@ -41,7 +42,7 @@ Pilings are usually cleaned on the same schedule as the rest of the dock. For mo
 ## Clean first, then protect
 Once pilings are clean you can see what you are working with. Sound wood pilings are good candidates for <a href="piling-wraps.html">piling wraps</a>, which help keep borers out. Wraps only go on clean pilings, so cleaning always comes first. Read <a href="blog-are-piling-wraps-worth-it.html">Are Piling Wraps Worth It?</a> before you decide.""",
 "faqs": [("Does cleaning damage wood pilings?", "Not when it is done right. The goal is to remove barnacles and oysters without gouging the wood. A pressure washer tip held too close can strip the surface."),
-         ("What part of the piling gets cleaned?", "We clean pilings from the cap down through the tidal zone, where barnacles and oysters build up and where wood pilings usually wear first."),
+         ("What part of the piling gets cleaned?", "We clean pilings from the cap down through the tidal zone, where wood pilings usually wear first, and our divers can clean and check them below the waterline."),
          ("Should I wrap my pilings after cleaning?", "Wraps go on clean pilings and help protect sound wood from marine borers and rot. Whether they are worth it depends on the age and condition of the piling.")],
 },
 {
