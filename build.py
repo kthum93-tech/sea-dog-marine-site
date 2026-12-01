@@ -1104,6 +1104,10 @@ def md(body):
 
 # Title tags stay 50-60 characters. H1s in blog_posts.py stay the full headline.
 BLOG_META = {
+    "dock-piling-cleaning-guide": (
+        "How Dock Piling Cleaning Works in Tampa Bay | Sea Dog Marine",
+        "Dock piling cleaning in Pinellas, Hillsborough and Manatee. Barnacle and oyster removal shows rot and borer damage. Text for a free video inspection.",
+    ),
     "how-often-clean-dock-tampa-bay": (
         "How Often to Clean a Dock in Tampa Bay | Sea Dog Marine",
         "Dock cleaning schedule in Pinellas, Hillsborough and Manatee. Most docks need barnacle removal every 6 to 12 months. Text for a free inspection.",
