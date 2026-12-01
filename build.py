@@ -12,7 +12,7 @@ TAGLINE = "Dock, Hull and Marine Repair"
 PHONE_DISPLAY = "727-699-4920"
 PHONE_E164 = "+17276994920"
 SCHEMA_PHONE = "+1-727-699-4920"
-INSURED_LINE = '<p class="trust"><b>Insured.</b> Owner Shea Ganison. Based in Indian Rocks Beach.</p>'
+INSURED_LINE = '<p class="trust"><b>Insured.</b> Owner Shea Ganisin. Based in Indian Rocks Beach.</p>'
 EMAIL = ""            # TODO: public business email. Leave blank. Do not publish the form inbox here.
 BASE_CITY = "Indian Rocks Beach"
 POSTAL_CODE = "33785"
@@ -344,7 +344,7 @@ def business_schema():
             d["geo"] = {"@type": "GeoCoordinates", "latitude": lat, "longitude": lng}
     d["founder"] = {
         "@type": "Person",
-        "name": "Shea Ganison",
+        "name": "Shea Ganisin",
         "jobTitle": "Owner, Sea Dog Marine",
         "worksFor": org_ref(),
     }
@@ -1097,7 +1097,7 @@ privacy_body = f"""
 <section class="wrap"><div class="svc-main">
 <h1>Privacy Policy</h1>
 <p class="lead">This policy describes how {BIZ} handles information you send when you ask for a quote or call or text us. Effective {LEGAL_EFFECTIVE}.</p>
-<p>{BIZ} is owned by Shea Ganison. Phone: <a href="tel:{PHONE_E164}">{PHONE_DISPLAY}</a> (call or text).</p>
+<p>{BIZ} is owned by Shea Ganisin. Phone: <a href="tel:{PHONE_E164}">{PHONE_DISPLAY}</a> (call or text).</p>
 <p>Home base: {HOME_BASE}. No street address is published. This is a service-area business.</p>
 <!-- TODO: add the business email. Do not guess. Do not publish the quote-form inbox here. -->
 <p>A public email address is not listed on this page yet.</p>
@@ -1113,7 +1113,7 @@ privacy_body = f"""
 pages["privacy-policy.html"] = page(
     "privacy-policy.html",
     "Sea Dog Marine Privacy Policy | Tampa Bay, Florida",
-    "Sea Dog Marine privacy policy for Tampa Bay quote requests. Phone 727-699-4920. Owner Shea Ganison. Home base is Indian Rocks Beach, FL 33785.",
+    "Sea Dog Marine privacy policy for Tampa Bay quote requests. Phone 727-699-4920. Owner Shea Ganisin. Home base is Indian Rocks Beach, FL 33785.",
     privacy_body,
     [business_ld(), crumbs([("Home", "index.html"), ("Privacy Policy", "privacy-policy.html")])],
 )
@@ -1123,7 +1123,7 @@ sms_body = f"""
 <section class="wrap"><div class="svc-main">
 <h1>SMS Terms</h1>
 <p class="lead">These terms cover optional text messages from {BIZ}. Effective {LEGAL_EFFECTIVE}.</p>
-<p>{BIZ} is owned by Shea Ganison. Texts come from <a href="tel:{PHONE_E164}">{PHONE_DISPLAY}</a>.</p>
+<p>{BIZ} is owned by Shea Ganisin. Texts come from <a href="tel:{PHONE_E164}">{PHONE_DISPLAY}</a>.</p>
 <p>Home base: {HOME_BASE}. No street address is published. This is a service-area business.</p>
 <!-- TODO: add the business email. Do not guess. Do not publish the quote-form inbox here. -->
 <p>A public email address is not listed on this page yet.</p>
@@ -1275,7 +1275,7 @@ for i, p in enumerate(POSTS):
     quick = p.get("quick", "").strip()
     if not quick:
         raise SystemExit(f"missing quick answer for {p['slug']}")
-    meta_bits = [f"By Shea Ganison, Owner, {BIZ}"]
+    meta_bits = [f"By Shea Ganisin, Owner, {BIZ}"]
     if published:
         meta_bits.append("Published: " + html.escape(date_words(published)))
     if modified:
@@ -1304,7 +1304,7 @@ for i, p in enumerate(POSTS):
     meta_title, meta_desc = BLOG_META[p["slug"]]
     art = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "description": meta_desc,
            "image": SITE_URL + "/assets/" + p["img"],
-           "author": {"@type": "Person", "name": "Shea Ganison", "jobTitle": "Owner, Sea Dog Marine", "worksFor": org_ref()},
+           "author": {"@type": "Person", "name": "Shea Ganisin", "jobTitle": "Owner, Sea Dog Marine", "worksFor": org_ref()},
            "publisher": org_ref(), "mainEntityOfPage": url(fn), "wordCount": words,
            "articleSection": "Waterfront Maintenance",
            "about": ["waterfront home maintenance", "Tampa Bay"],
@@ -1319,7 +1319,7 @@ for i, p in enumerate(POSTS):
     if modified:
         art["dateModified"] = modified
         article_meta.append(f'<meta property="article:modified_time" content="{html.escape(modified, quote=True)}">')
-    article_meta.append('<meta property="article:author" content="Shea Ganison">')
+    article_meta.append('<meta property="article:author" content="Shea Ganisin">')
     article_meta.append('<meta property="article:section" content="Waterfront Maintenance">')
     date_comment = "<!-- TODO: BlogPosting datePublished and dateModified omitted until real dates are known. -->" if not (published and modified) else ""
     pages[fn] = page(fn, meta_title, meta_desc, body,
@@ -1512,7 +1512,7 @@ def assert_meta(pages):
                 raise SystemExit(f"blog og:type is not article on {fn}")
             if "<b>Quick answer.</b>" not in doc:
                 raise SystemExit(f"missing quick answer on {fn}")
-            if 'property="article:author" content="Shea Ganison"' not in doc:
+            if 'property="article:author" content="Shea Ganisin"' not in doc:
                 raise SystemExit(f"missing article:author on {fn}")
             if "Published: TODO" in doc or "Updated: TODO" in doc:
                 raise SystemExit(f"visible TODO date on {fn}")
@@ -1551,7 +1551,7 @@ def assert_schema(pages):
                 if data.get("@type") != ["HomeAndConstructionBusiness", "LocalBusiness"]:
                     raise SystemExit(f"business @type changed on {fn}")
                 founder = data.get("founder") or {}
-                if founder.get("@type") != "Person" or founder.get("name") != "Shea Ganison":
+                if founder.get("@type") != "Person" or founder.get("name") != "Shea Ganisin":
                     raise SystemExit(f"founder missing on {fn}")
                 if founder.get("worksFor", {}).get("@id") != SITE_URL + "/#business":
                     raise SystemExit(f"founder worksFor @id mismatch on {fn}")
