@@ -1081,6 +1081,9 @@ pages["sms-terms.html"] = page(
 # ------------------------------------------------------------------ blog
 from blog_posts import POSTS
 SVC_BY_SLUG = {s["slug"]: s for s in SERVICES}
+# Non service pages a blog post can list under Related Services.
+SVC_BY_SLUG["free-video-inspection"] = {"slug": "free-video-inspection", "name": "Free Video Inspection"}
+SVC_BY_SLUG["dive-services"] = {"slug": "dive-services", "name": "Dive Services"}
 
 def md(body):
     out, ul = [], False
@@ -1105,6 +1108,10 @@ def md(body):
 
 # Title tags stay 50-60 characters. H1s in blog_posts.py stay the full headline.
 BLOG_META = {
+    "dock-seawall-inspection-guide": (
+        "Dock and Seawall Inspection in Tampa Bay | Sea Dog Marine",
+        "Seawall inspection in Tampa Bay: what a dock and seawall check covers above and below the waterline, and how to start with a free video inspection.",
+    ),
     "dock-piling-cleaning-guide": (
         "How Dock Piling Cleaning Works in Tampa Bay | Sea Dog Marine",
         "Dock piling cleaning in Pinellas, Hillsborough and Manatee. Barnacle and oyster removal shows rot and borer damage. Text for a free video inspection.",

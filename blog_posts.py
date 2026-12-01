@@ -1,10 +1,59 @@
-# 17 blog posts for Sea Dog Marine. Format: lines starting "## " are H2, "- " are bullets, others paragraphs.
+# 18 blog posts for Sea Dog Marine. Format: lines starting "## " are H2, "- " are bullets, others paragraphs.
 # "links" are service page slugs to cross link. Keep copy free of em dashes.
 # "quick" is a 2-3 sentence answer drawn only from the post body.
 # TODO: add "published" and "modified" as real YYYY-MM-DD dates when known.
 # Leave them unset. Do not invent staggered dates.
 
 POSTS = [
+{
+"slug": "dock-seawall-inspection-guide",
+"title": "What a Dock and Seawall Inspection Covers in Tampa Bay",
+"desc": "What a dock and seawall inspection looks at above and below the waterline, why growth has to come off first, and how to start with a free video inspection.",
+"quick": "A dock and seawall inspection looks at the seawall cap, face, joints, the base of the wall and the yard behind it, then the pilings, framing, decking, hardware, ladder and lift on the dock. Barnacles and oysters hide much of that, so the surface has to be cleaned to see it, including below the waterline. It is a visual condition check, not an engineering evaluation.",
+"published": "",
+"modified": "",
+"img": "seawall.jpg", "links": ["free-video-inspection", "seawall-cleaning", "piling-cleaning", "dive-services"],
+"body": """Most seawall and dock problems in Tampa Bay are cheaper to deal with early than late. A gap between seawall panels can let soil wash out from behind the wall, and months later that can show up as a sinkhole in the yard. A regular look at the whole structure is how you catch problems while they are still small.
+## The seawall: what gets checked
+- The cap. The concrete top of the wall is checked for cracks, spalling, rust stains and separation from the panels. Rust stains can mean salt water is reaching the steel inside the concrete.
+- The wall face and panels. Cracks, holes, missing chunks, and any lean or bow toward the water. A wall that tips toward the water can mean the base has lost support or the tiebacks are failing.
+- The joints between panels. Gaps and open seams are a common path for soil to wash out of the yard. Sometimes you can see backfill in the water at the joints at low tide.
+- Weep holes, if your wall has them. They let water drain out from behind the wall. When growth clogs them, water pressure can build up behind the wall.
+- The base of the wall below the waterline. Erosion at the bottom of the wall can let panels tilt out or crack the cap.
+- The yard behind the wall. Sinkholes, settling pavers and soft spots are often the first thing homeowners notice.
+For the full list of red flags and what each one means, read <a href="blog-signs-seawall-failing.html">7 Warning Signs Your Seawall Needs Attention</a>.
+## The dock: what gets checked
+- Pilings: thinning or soft wood at the waterline, signs of marine borers, cracks and spalling on concrete pilings, and the condition of any wraps. See <a href="blog-dock-piling-cleaning-guide.html">Dock Piling Cleaning in Tampa Bay</a>.
+- Framing: stringers and joists under the deck for rot, splits and sagging.
+- Decking: soft, cracked or loose boards and slippery algae.
+- Hardware: corroded bolts, brackets and fasteners, which can fail even when the wood around them looks fine.
+- Ladder: growth on the rungs, loose mounts and sharp barnacles where people climb out. See <a href="blog-dock-ladder-safety.html">dock ladder safety</a>.
+- Boat lift: growth on cables, cradles and lift pilings. See <a href="blog-barnacles-boat-lift-damage.html">how barnacles damage your boat lift</a>.
+## Why the growth has to come off first
+Barnacles, oysters and algae grow right over the wall face, the joints and the weep holes, which are the places where cracks, open seams and leaks show up. Looking through a crust of growth is mostly guessing. That is why inspection and cleaning go together: our <a href="seawall-cleaning.html">seawall cleaning</a> and <a href="piling-cleaning.html">piling cleaning</a> include a visual condition check as the surface is exposed. With our <a href="dive-services.html">dive services</a>, a diver can clean and inspect pilings and the seawall below the waterline, not just what you can see from the yard.
+## Start with a free video inspection
+You can get a first look without a site visit. Here is how to shoot a useful video:
+- Go at low tide, when more of the wall and pilings are out of the water.
+- Walk the whole wall slowly. Film the cap, then point the camera down at the face and the waterline.
+- Get close on anything odd: cracks, rust stains, gaps between panels or muddy water coming through.
+- Turn around and film the yard behind the wall for sinkholes, settling or cracked pavers.
+- Walk the dock and show the pilings at the waterline, the decking, the ladder and the lift.
+- Text it to 727-699-4920 with your address or nearest city.
+We send back a recommendation and a price, usually the same day. More details are on the <a href="free-video-inspection.html">free video inspection page</a>.
+## What you get back
+After a cleaning, you get photos and notes on what we saw, so you know which parts look fine, which to keep an eye on and which need a closer look. We can price anything we handle, like cleaning, <a href="piling-wraps.html">piling wraps</a> or a <a href="maintenance-plans.html">maintenance plan</a>.
+## What this is not
+This is a visual condition check, not a structural engineering evaluation. If we see signs of a serious problem, such as a leaning wall, soil washing out or a failing piling, we tell you plainly and recommend you have a licensed engineer or marine contractor evaluate it.
+## When to get one
+- Whenever the dock and seawall are cleaned. Our post on <a href="blog-how-often-clean-dock-tampa-bay.html">how often to clean your dock in Tampa Bay</a> covers the schedule.
+- Before hurricane season. Use our <a href="blog-hurricane-prep-dock-seawall-checklist.html">hurricane prep checklist</a>.
+- After a major storm. Use the <a href="blog-after-storm-dock-seawall-inspection.html">after the storm checklist</a>.
+- Before buying or selling. See <a href="blog-buying-waterfront-home-dock-seawall-inspection.html">buying a waterfront home</a> and <a href="blog-seawall-dock-cleaning-home-value.html">cleaning before you sell</a>.
+- Any time you notice a new sinkhole, crack or lean.""",
+"faqs": [("Why does a seawall need to be cleaned before it can be inspected?", "Barnacles, oysters and algae cover the wall face, joints and weep holes, which is where cracks, open seams and leaks show up. Cleaning exposes the surface so problems can be seen."),
+         ("Is this a structural engineering inspection?", "No. It is a visual condition check above and below the waterline. If we see signs of a serious problem, we recommend having a licensed engineer or marine contractor evaluate it."),
+         ("How does the free video inspection work?", "Film your seawall and dock, ideally at low tide, and text it to 727-699-4920. We send back a recommendation and a price, usually the same day.")],
+},
 {
 "slug": "dock-piling-cleaning-guide",
 "title": "Dock Piling Cleaning in Tampa Bay: How It Works",
@@ -40,7 +89,8 @@ More on this in <a href="blog-diy-vs-professional-dock-cleaning.html">DIY vs. Pr
 ## How often pilings need it
 Pilings are usually cleaned on the same schedule as the rest of the dock. For most Tampa Bay homes that is every 6 to 12 months, depending on shade, water flow and how much growth your spot gets. Our post on <a href="blog-how-often-clean-dock-tampa-bay.html">how often to clean your dock in Tampa Bay</a> walks through how to pick your interval, and <a href="blog-marine-growth-seasons-tampa-bay.html">marine growth seasons in Tampa Bay</a> explains the timing. If you have a boat lift, the lift pilings collect growth too. See <a href="blog-barnacles-boat-lift-damage.html">How Barnacles Damage Your Boat Lift</a>.
 ## Clean first, then protect
-Once pilings are clean you can see what you are working with. Sound wood pilings are good candidates for <a href="piling-wraps.html">piling wraps</a>, which help keep borers out. Wraps only go on clean pilings, so cleaning always comes first. Read <a href="blog-are-piling-wraps-worth-it.html">Are Piling Wraps Worth It?</a> before you decide.""",
+Once pilings are clean you can see what you are working with. Sound wood pilings are good candidates for <a href="piling-wraps.html">piling wraps</a>, which help keep borers out. Wraps only go on clean pilings, so cleaning always comes first. Read <a href="blog-are-piling-wraps-worth-it.html">Are Piling Wraps Worth It?</a> before you decide.
+Keep reading: <a href="blog-dock-seawall-inspection-guide.html">What a Dock and Seawall Inspection Covers in Tampa Bay</a>.""",
 "faqs": [("Does cleaning damage wood pilings?", "Not when it is done right. The goal is to remove barnacles and oysters without gouging the wood. A pressure washer tip held too close can strip the surface."),
          ("What part of the piling gets cleaned?", "We clean pilings from the cap down through the tidal zone, where wood pilings usually wear first, and our divers can clean and check them below the waterline."),
          ("Should I wrap my pilings after cleaning?", "Wraps go on clean pilings and help protect sound wood from marine borers and rot. Whether they are worth it depends on the age and condition of the piling.")],
@@ -97,7 +147,7 @@ On shaded dock boards and railings, mold and mildew create black and gray staini
 - Curb appeal: a clean wall and dock make a waterfront home look cared for.
 ## What to do about it
 A professional cleaning removes all of it down through the tidal zone, then a maintenance schedule keeps it from building back up. Text us a photo of your seawall and we will tell you what you have and what it takes to clean it.
-Keep reading: <a href="blog-dock-piling-cleaning-guide.html">Dock Piling Cleaning in Tampa Bay: How It Works</a>.""",
+Keep reading: <a href="blog-dock-piling-cleaning-guide.html">Dock Piling Cleaning in Tampa Bay: How It Works</a> and <a href="blog-dock-seawall-inspection-guide.html">What a Dock and Seawall Inspection Covers in Tampa Bay</a>.""",
 "faqs": [("Are barnacles bad for my seawall?", "Barnacles themselves rarely break a wall, but heavy barnacle and oyster growth hides cracks and joint failures that need attention."),
          ("Why do oysters grow on my seawall?", "Oysters settle on hard surfaces in the tidal zone, especially in warm, brackish canal water common across Tampa Bay.")],
 },
@@ -127,7 +177,8 @@ If the waterline band is so covered with oysters and barnacles that you cannot s
 ## How cleaning helps
 When we clean a seawall, we strip the growth off the face and cap so the real surface is visible. We document what we see with photos and video so you can decide whether to monitor it, repair it or bring in a seawall contractor. Many owners in Pinellas and Manatee use those photos to plan repairs before storm season.
 ## Next step
-Send us a quick video of your seawall at low tide. We will tell you what cleaning will involve and flag anything that looks like it needs a closer look.""",
+Send us a quick video of your seawall at low tide. We will tell you what cleaning will involve and flag anything that looks like it needs a closer look.
+Keep reading: <a href="blog-dock-seawall-inspection-guide.html">What a Dock and Seawall Inspection Covers in Tampa Bay</a>.""",
 "faqs": [("How do I know if my seawall is failing?", "Watch for cracks, soil loss behind the wall, leaning, open joints, rust stains and water seeping through the face."),
          ("Does cleaning a seawall help find damage?", "Yes. Removing barnacles and oysters exposes the concrete so cracks and spalling can be seen and documented.")],
 },
