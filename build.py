@@ -11,6 +11,8 @@ BIZ = "Sea Dog Marine"
 TAGLINE = "Dock, Hull and Marine Repair"
 PHONE_DISPLAY = "727-699-4920"
 PHONE_E164 = "+17276994920"
+SCHEMA_PHONE = "+1-727-699-4920"
+INSURED_LINE = '<p class="trust"><b>Insured.</b> Owner Shea Ganison. Based in Indian Rocks Beach.</p>'
 EMAIL = ""            # TODO: public business email. Leave blank. Do not publish the form inbox here.
 BASE_CITY = "Indian Rocks Beach"
 POSTAL_CODE = "33785"
@@ -256,7 +258,7 @@ FAQ_DIVE = [
 FAQ_HOME = [
     ("What areas does Sea Dog Marine serve?", "Sea Dog Marine serves waterfront homes and businesses in Pinellas, Hillsborough and Manatee counties, including St. Petersburg, Clearwater, Tampa, Apollo Beach, Bradenton and Anna Maria Island."),
     ("What marine growth do you remove?", "We remove algae, barnacles, oysters, mold, slime and other marine growth from docks, seawalls, pilings, ladders and boat lifts."),
-    ("How does the free video inspection work?", "Text a short video or photos of your dock, seawall or lift to 727-699-4920. We review it and send back a recommendation and price, often the same day, with no site visit needed to get started."),
+    ("How does the free video inspection work?", "Text a short video or photos of your dock, seawall or lift to 727-699-4920. We review it and send back a recommendation and price, usually the same day, with no site visit needed to get started."),
     ("How much does dock or seawall cleaning cost?", "Price depends on size, amount of growth and access. Send a free video inspection by text to 727-699-4920 for a fast, accurate quote."),
     ("Do you offer recurring maintenance?", "Yes. We offer maintenance plans with scheduled cleanings, storm prep and photo reports for homeowners, HOAs, rentals and marinas."),
 ]
@@ -309,10 +311,9 @@ def business_schema():
         "slogan": "Remove Growth. Restore. Protect.",
         "description": "Sea Dog Marine, based in Indian Rocks Beach, provides professional dock cleaning, seawall cleaning, piling cleaning and barnacle removal, boat lift cleaning, ladder degrowth, piling wraps, waterfront maintenance plans and dive services (underwater cleaning and inspection of dock pilings and seawalls, in-water hull cleaning, zinc anode replacement and propeller cleaning) in Pinellas, Hillsborough and Manatee counties, Florida.",
         "url": SITE_URL + "/",
-        "telephone": PHONE_E164,
+        "telephone": SCHEMA_PHONE,
         "image": SITE_URL + "/assets/og-flyer.jpg",
         "logo": SITE_URL + "/assets/logo.jpg",
-        "priceRange": "$$",
         "address": {"@type": "PostalAddress", "addressRegion": "FL", "addressCountry": "US"},
         "areaServed": areas,
         "knowsAbout": ["dock cleaning", "seawall cleaning", "barnacle removal", "oyster removal", "piling cleaning", "piling wraps", "boat lift cleaning", "marine growth removal", "storm preparation for docks", "hull cleaning", "boat bottom cleaning", "zinc anode replacement", "propeller cleaning"],
@@ -320,7 +321,7 @@ def business_schema():
         "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Marine Cleaning and Maintenance Services",
             "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": s["name"], "url": url(s["slug"] + ".html")}} for s in SERVICES]
             + [{"@type": "Offer", "price": "0", "priceCurrency": "USD", "itemOffered": {"@type": "Service", "name": "Free Video Inspection"}}]},
-        "contactPoint": {"@type": "ContactPoint", "telephone": PHONE_E164, "contactType": "customer service", "areaServed": "US-FL", "availableLanguage": "English"},
+        "contactPoint": {"@type": "ContactPoint", "telephone": SCHEMA_PHONE, "contactType": "customer service", "areaServed": "US-FL", "availableLanguage": "English"},
     }
     city = real_text(BASE_CITY)
     postal = real_text(POSTAL_CODE)
@@ -595,6 +596,18 @@ CITIES = [
         ],
     },
     {
+        "name": "Indian Rocks Beach", "slug": "indian-rocks-beach-dock-seawall-cleaning", "county": "pinellas",
+        "title": "Indian Rocks Beach Dock & Seawall Cleaning | Sea Dog Marine",
+        "desc": "Dock, seawall and hull cleaning in Indian Rocks Beach, FL, our home base. Barnacle removal on Intracoastal docks. Call or text 727-699-4920 today.",
+        "intro": "Indian Rocks Beach is Sea Dog Marine's home base. The city sits on Sand Key, a barrier island with the Gulf of Mexico on the west and the Intracoastal Waterway Narrows on the east, where many homes sit on finger islands that reach into the Intracoastal.",
+        "detail": "Docks and seawalls along the Narrows and the finger island canals stay in salt water year round, so barnacles, oysters and algae build up in the tidal band on pilings, seawall caps, ladders and lifts. Sea Dog Marine cleans those surfaces from the dock and from the water, and a diver can clean and check pilings and seawalls below the waterline. Hull cleaning, zinc replacement and propeller cleaning are done in the water at the dock.",
+        "nearby": ["Largo", "Clearwater", "Madeira Beach"],
+        "faqs": [
+            ("Is Sea Dog Marine based in Indian Rocks Beach?", "Yes. Indian Rocks Beach is our home base, and we serve waterfront homes across Pinellas, Hillsborough and Manatee counties."),
+            ("Do you clean docks on the Intracoastal in Indian Rocks Beach?", "Yes. We clean docks, seawalls, pilings, ladders and lifts along the Narrows and the finger island canals. Text a short video to 727-699-4920."),
+        ],
+    },
+    {
         "name": "Apollo Beach", "slug": "apollo-beach-dock-seawall-cleaning", "county": "hillsborough",
         "title": "Apollo Beach Dock and Seawall Cleaning, FL | Sea Dog Marine",
         "desc": "Dock, seawall and hull cleaning in Apollo Beach, FL. Oyster and barnacle removal on canal seawalls. Text 727-699-4920 for a free video inspection.",
@@ -782,11 +795,63 @@ def quote_section():
 {script}
 </section>"""
 
+# Related guides. Three blog posts per service page, picked by topic.
+SERVICE_GUIDES = {
+    "dock-cleaning": ["how-often-clean-dock-tampa-bay", "wood-vs-composite-dock-florida", "diy-vs-professional-dock-cleaning"],
+    "seawall-cleaning": ["dock-seawall-inspection-guide", "signs-seawall-failing", "barnacles-vs-oysters-seawall"],
+    "piling-cleaning": ["dock-piling-cleaning-guide", "marine-borers-dock-piling-rot", "are-piling-wraps-worth-it"],
+    "boat-lift-cleaning": ["barnacles-boat-lift-damage", "marine-growth-seasons-tampa-bay", "hurricane-prep-dock-seawall-checklist"],
+    "ladder-cleaning": ["dock-ladder-safety", "barnacles-vs-oysters-seawall", "vacation-rental-seasonal-dock-maintenance"],
+    "piling-wraps": ["are-piling-wraps-worth-it", "marine-borers-dock-piling-rot", "dock-piling-cleaning-guide"],
+    "maintenance-plans": ["hurricane-prep-dock-seawall-checklist", "after-storm-dock-seawall-inspection", "canal-community-hoa-seawall-maintenance"],
+    "hull-cleaning": ["marine-growth-seasons-tampa-bay", "barnacles-boat-lift-damage", "after-storm-dock-seawall-inspection"],
+    "zinc-anode-replacement": ["barnacles-boat-lift-damage", "marine-growth-seasons-tampa-bay", "hurricane-prep-dock-seawall-checklist"],
+    "prop-cleaning": ["marine-growth-seasons-tampa-bay", "barnacles-boat-lift-damage", "dock-piling-cleaning-guide"],
+}
+# City pages rotate through the posts most useful to a waterfront homeowner, three at a time.
+CITY_GUIDE_POOL = ["how-often-clean-dock-tampa-bay", "dock-seawall-inspection-guide", "dock-piling-cleaning-guide",
+                   "signs-seawall-failing", "barnacles-vs-oysters-seawall", "hurricane-prep-dock-seawall-checklist",
+                   "marine-growth-seasons-tampa-bay", "barnacles-boat-lift-damage", "marine-borers-dock-piling-rot",
+                   "buying-waterfront-home-dock-seawall-inspection"]
+# Optional first pick for a city where one topic clearly fits better.
+CITY_GUIDE_FIRST = {
+    "apollo-beach-dock-seawall-cleaning": "canal-community-hoa-seawall-maintenance",
+    "anna-maria-island-dock-seawall-cleaning": "vacation-rental-seasonal-dock-maintenance",
+    "st-pete-beach-dock-seawall-cleaning": "vacation-rental-seasonal-dock-maintenance",
+    "treasure-island-dock-seawall-cleaning": "vacation-rental-seasonal-dock-maintenance",
+}
+from blog_posts import POSTS
+POST_BY_SLUG = {p["slug"]: p for p in POSTS}
+
+def city_guides(city):
+    i = CITIES.index(city)
+    picks = []
+    first = CITY_GUIDE_FIRST.get(city["slug"])
+    if first:
+        picks.append(first)
+    k = 0
+    while len(picks) < 3:
+        slug = CITY_GUIDE_POOL[(i * 3 + k) % len(CITY_GUIDE_POOL)]
+        if slug not in picks:
+            picks.append(slug)
+        k += 1
+    return picks
+
+def related_guides_html(slugs):
+    if len(slugs) != 3 or len(set(slugs)) != 3:
+        raise SystemExit(f"related guides need 3 distinct posts: {slugs}")
+    items = []
+    for slug in slugs:
+        if slug not in POST_BY_SLUG:
+            raise SystemExit(f"related guide points to a missing post: {slug}")
+        items.append(f'<li><a href="blog-{slug}.html">{POST_BY_SLUG[slug]["title"]}</a></li>')
+    return '<h2>Related guides</h2><ul class="arealist">' + "".join(items) + "</ul>"
+
 pages = {}
 
 # Home
-svc_cards = "".join(f"""<a class="card" href="{s['slug']}.html"><img src="assets/{s['img']}" alt="{s['name']} by {BIZ} in Tampa Bay" loading="lazy" width="560" height="360"><div><h3>{s['name']}</h3><p>{s['card']}</p><span class="more">Learn more</span></div></a>""" for s in DOCK_SERVICES)
-dive_cards = "".join(f"""<a class="card" href="{s['slug']}.html"><img src="assets/{s['img']}" alt="{s['name']} by {BIZ} in Tampa Bay" loading="lazy" width="560" height="360"><div><h3>{s['name']}</h3><p>{s['card']}</p><span class="more">Learn more</span></div></a>""" for s in DIVE_SERVICES)
+svc_cards = "".join(f"""<a class="card" href="{s['slug']}.html"><img src="assets/{s['img']}" alt="{s['name']} by {BIZ} in Tampa Bay" loading="lazy" width="560" height="360"><div><h3>{s['name']}</h3><p>{s['card']}</p><span class="more">{s['name']} details</span></div></a>""" for s in DOCK_SERVICES)
+dive_cards = "".join(f"""<a class="card" href="{s['slug']}.html"><img src="assets/{s['img']}" alt="{s['name']} by {BIZ} in Tampa Bay" loading="lazy" width="560" height="360"><div><h3>{s['name']}</h3><p>{s['card']}</p><span class="more">{s['name']} details</span></div></a>""" for s in DIVE_SERVICES)
 county_cards = "".join(f"""<a class="area" href="{c['slug']}.html"><h3>{c['name']}</h3><p>{', '.join(c['cities'][:6])} and more</p></a>""" for c in COUNTIES.values())
 home_body = f"""
 <section class="hero"><div class="wrap hero-in">
@@ -795,7 +860,7 @@ home_body = f"""
 <h1>Dock, Seawall and Piling Cleaning in Pinellas, Hillsborough and Manatee Counties</h1>
 <p class="lead"><b>{BIZ}</b> removes algae, barnacles, oysters, mold and marine growth from docks, seawalls, pilings, ladders and boat lifts. We restore your waterfront and protect it so it lasts.</p>
 <div class="hero-btns"><a class="btn red" href="sms:{PHONE_E164}">Text for a Free Video Inspection</a><a class="btn outline" href="tel:{PHONE_E164}">Call {PHONE_DISPLAY}</a></div>
-<ul class="checks"><li>Free video inspections</li><li>Before and after photos</li><li>Maintenance plans</li></ul>
+<ul class="checks"><li>Free video inspections</li><li>Before and after photos</li><li>Maintenance plans</li><li>Insured</li></ul>
 </div>
 <div class="ba"><figure><img src="assets/before.jpg" alt="Dock piling covered in barnacles and oysters before cleaning" width="430" height="1000"><figcaption>Before</figcaption></figure><figure><img src="assets/after.jpg" alt="Dock piling after professional barnacle removal by {BIZ}" width="540" height="460"><figcaption>After</figcaption></figure></div>
 </div></section>
@@ -832,12 +897,12 @@ pages["index.html"] = page("index.html",
 # Service pages
 for s in SERVICES:
     others = "".join(f'<li><a href="{o["slug"]}.html">{o["name"]}</a></li>' for o in SERVICES if o is not s)
-    areas = "".join(f'<li><a href="{c["slug"]}.html">{s["name"]} in {c["name"]}</a><br><small>{", ".join(c["cities"][:5])}</small></li>' for c in COUNTIES.values())
+    areas = "".join(f'<li><a href="{c["slug"]}.html">Dock, seawall and piling cleaning in {c["name"]}</a><br><small>{s["name"]} available in {", ".join(c["cities"][:5])}</small></li>' for c in COUNTIES.values())
     if s.get("dive"):
         process = "".join(f"<li>{step}</li>" for step in s["process"])
         related = "".join(f'<li><a href="{o["slug"]}.html">{o["name"]}</a></li>' for o in DIVE_SERVICES if o is not s)
         related += '<li><a href="dive-services.html">All dive services</a></li><li><a href="boat-lift-cleaning.html">Boat lift cleaning</a></li><li><a href="service-areas.html">Service areas</a></li><li><a href="free-video-inspection.html">Free video inspection</a></li>'
-        city_links = "".join(f'<li><a href="{c["slug"]}.html">{s["name"]} in {c["name"]}</a></li>' for c in CITIES)
+        city_links = "".join(f'<li><a href="{c["slug"]}.html">Dock, seawall and hull cleaning in {html.escape(c["name"])}</a></li>' for c in CITIES)
         crumb = f'<div class="wrap crumbs"><a href="index.html">Home</a> / <a href="dive-services.html">Dive Services</a> / <span>{s["name"]}</span></div>'
         crumb_ld = [("Home", "index.html"), ("Dive Services", "dive-services.html"), (s["name"], s["slug"] + ".html")]
         middle = f"""
@@ -864,9 +929,10 @@ for s in SERVICES:
 <p class="lead">{s['lead']}</p>
 <img class="svc-img" src="assets/{s['img']}" alt="{s['name']} by {BIZ} in Tampa Bay, Florida" width="600" height="360">
 {middle}
+{related_guides_html(SERVICE_GUIDES[s["slug"]])}
 {faq_html(s['faqs'])}
 </div>
-<aside class="side"><div class="box"><h3>Get a Free Video Inspection</h3><p>Text a video or photos and get a price fast.</p><a class="btn red block" href="sms:{PHONE_E164}">Text {PHONE_DISPLAY}</a><a class="btn outline block" href="tel:{PHONE_E164}">Call {PHONE_DISPLAY}</a></div>
+<aside class="side"><div class="box"><h3>Get a Free Video Inspection</h3><p>Text a video or photos and get a price fast.</p>{INSURED_LINE}<a class="btn red block" href="sms:{PHONE_E164}">Text {PHONE_DISPLAY}</a><a class="btn outline block" href="tel:{PHONE_E164}">Call {PHONE_DISPLAY}</a></div>
 <div class="box"><h3>Other Services</h3><ul>{others}</ul></div></aside>
 </section>"""
     # TODO: add Service.offers only when real prices are provided. Do not invent prices.
@@ -913,7 +979,7 @@ for key, c in COUNTIES.items():
 <h2>Cities and communities we serve in {c['name']}</h2><ul class="cities">{city_list}</ul>
 {faq_html(faqs)}
 </div>
-<aside class="side"><div class="box"><h3>Free Video Inspection</h3><p>Serving all of {c['name']}.</p><a class="btn red block" href="sms:{PHONE_E164}">Text {PHONE_DISPLAY}</a><a class="btn outline block" href="tel:{PHONE_E164}">Call {PHONE_DISPLAY}</a></div></aside>
+<aside class="side"><div class="box"><h3>Call or Text {BIZ}</h3><p>Serving all of {c['name']}.</p><a class="btn red block" href="sms:{PHONE_E164}">Text {PHONE_DISPLAY}</a><a class="btn outline block" href="tel:{PHONE_E164}">Call {PHONE_DISPLAY}</a></div></aside>
 </section>"""
     area_ld = {"@context": "https://schema.org", "@type": "Service", "name": f"Marine cleaning in {c['name']}",
                "serviceType": "Dock, seawall, piling and boat lift cleaning",
@@ -959,9 +1025,10 @@ for city in CITIES:
 <ul class="checks col">{svcs}</ul>
 <h2>Nearby areas</h2>
 <ul class="arealist">{nearby}<li><a href="{county['slug']}.html">Dock and seawall cleaning in {county['name']}</a></li><li><a href="service-areas.html">All service areas</a></li></ul>
+{related_guides_html(city_guides(city))}
 {faq_html(city['faqs'])}
 </div>
-<aside class="side"><div class="box"><h3>Free Video Inspection</h3><p>Serving {html.escape(city['name'])}. Call or text {PHONE_DISPLAY}.</p><a class="btn red block" href="sms:{PHONE_E164}">Text {PHONE_DISPLAY}</a><a class="btn outline block" href="tel:{PHONE_E164}">Call {PHONE_DISPLAY}</a></div></aside>
+<aside class="side"><div class="box"><h3>Call or Text {BIZ}</h3><p>Serving {html.escape(city['name'])}. Call or text {PHONE_DISPLAY}.</p>{INSURED_LINE}<a class="btn red block" href="sms:{PHONE_E164}">Text {PHONE_DISPLAY}</a><a class="btn outline block" href="tel:{PHONE_E164}">Call {PHONE_DISPLAY}</a></div></aside>
 </section>"""
     area_served = [
         {"@type": "City", "name": city["name"] + ", FL"},
@@ -990,7 +1057,7 @@ pages["free-video-inspection.html"] = page("free-video-inspection.html", "Free V
 <h1>Free Video Inspection and Quote</h1>
 <p class="lead">No waiting around for a site visit. Text us a short video and we will tell you exactly what your dock, seawall, pilings or lift need and what it will cost.</p>
 <h2>What you get</h2>
-<p>Text a short video or photos of your dock, seawall or lift to {PHONE_DISPLAY}. We review it and send back a recommendation and a price, often the same day, with no site visit needed to get started. The recommendation says what the dock, seawall, pilings or lift needs. Price depends on size, amount of growth and access.</p>
+<p>Text a short video or photos of your dock, seawall or lift to {PHONE_DISPLAY}. We review it and send back a recommendation and a price, usually the same day, with no site visit needed to get started. The recommendation says what the dock, seawall, pilings or lift needs. Price depends on size, amount of growth and access.</p>
 <h2>How it works</h2>
 <ol>
 <li><b>Send a video.</b> Text a short video or photos to {PHONE_DISPLAY}. A 30 to 60 second video walking the dock or seawall is enough, with close ups of pilings, ladders and lift cradles. Include your address or nearest city, your name and the best time to reach you.</li>
