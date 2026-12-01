@@ -1,10 +1,50 @@
-# 16 blog posts for Sea Dog Marine. Format: lines starting "## " are H2, "- " are bullets, others paragraphs.
+# 17 blog posts for Sea Dog Marine. Format: lines starting "## " are H2, "- " are bullets, others paragraphs.
 # "links" are service page slugs to cross link. Keep copy free of em dashes.
 # "quick" is a 2-3 sentence answer drawn only from the post body.
 # TODO: add "published" and "modified" as real YYYY-MM-DD dates when known.
 # Leave them unset. Do not invent staggered dates.
 
 POSTS = [
+{
+"slug": "dock-piling-cleaning-guide",
+"title": "Dock Piling Cleaning in Tampa Bay: How It Works",
+"desc": "What grows on dock pilings, what it hides on wood and concrete, and how professional piling cleaning works in Pinellas, Hillsborough and Manatee counties.",
+"quick": "Dock piling cleaning removes barnacles, oysters and algae from the posts that hold up your dock, from the cap down through the tidal zone and, with a diver, below the waterline. The real payoff is not looks. Clean pilings let you see soft spots, borer damage and cracks before they turn into a piling replacement.",
+"published": "",
+"modified": "",
+"img": "after.jpg", "links": ["piling-cleaning", "dock-cleaning"],
+"body": """Pilings are the part of a dock nobody looks at until something goes wrong. They sit in warm salt water all year, and in Tampa Bay that means a steady layer of growth from the high tide line down. That growth hides the condition of the wood or concrete underneath, and the pilings are what keep the whole dock standing.
+## What grows on pilings and why it matters
+A piling has three zones, and each one collects something different.
+- Above high tide: algae, slime and mildew. This is where you look for soft wood, splits and checking at the top of the piling.
+- The tidal zone, between low and high tide: barnacles and oysters, often in thick clusters. Wood pilings usually wear here first, because the wood is wet, then dry, then wet again every day.
+- Below the low tide line: barnacles, oysters, sponges and soft growth over the part of the piling that never dries out. This is the part a diver cleans and checks.
+Not sure what is on yours? Our guide to <a href="blog-barnacles-vs-oysters-seawall.html">barnacles vs. oysters</a> shows how to tell them apart.
+## Wood pilings
+Many docks around St. Petersburg, Clearwater, Tampa and Bradenton sit on pressure treated wood pilings. Barnacles and oysters do not rot the wood, but they hide the early signs of trouble. The bigger threat is marine borers. Shipworms bore deep tunnels inside the wood and leave only small holes at the surface, so a piling can be badly weakened before it looks it. Boring isopods such as gribbles chew the outside of the wood, which is what gives an old piling that thin, hourglass shape near the waterline. Florida water stays warm enough for borers to work all year. Learn more in <a href="blog-marine-borers-dock-piling-rot.html">Marine Borers and Piling Rot</a>.
+## Concrete pilings
+Concrete pilings last longer, but they are not maintenance free. Over time, salt from the water works into the concrete and reaches the steel inside. The steel rusts and swells, the concrete cracks along the steel, and pieces break off. That is called spalling, and it shows up most often in and just above the tidal zone. A thick crust of barnacles makes those first hairline cracks and rust stains almost impossible to see.
+## How professional piling cleaning works
+- Look first. We check the pilings before we start, so we know which ones need extra care.
+- Remove the hard growth. Barnacles and oysters come off from the cap down through the tidal zone. The goal is to take the growth off without gouging the wood or chipping the concrete.
+- Go below the waterline. With our <a href="dive-services.html">dive services</a>, a diver cleans and checks pilings underwater too, not just the part you can reach from the dock.
+- Clean the caps and tops. Algae and slime come off the top of each piling.
+- Tell you what we found. You get condition notes on any soft spots or damage we see, so you know which pilings are fine and which need a closer look.
+We work from the dock, the shoreline or the water, depending on what your property needs. See our <a href="piling-cleaning.html">piling cleaning</a> service for what is included, or pair it with <a href="dock-cleaning.html">dock cleaning</a> on the same visit.
+## Why DIY piling cleaning usually goes wrong
+- Pressure washers strip wood. A narrow tip held close to a treated piling can cut into the surface.
+- Barnacles cut. Scraping from a ladder or kayak is an easy way to get a deep cut, and health officials warn that open wounds exposed to warm salt or brackish water can pick up Vibrio infections.
+- You only clean what you can reach. Growth below the waterline, where borers and cracks hide, stays covered.
+- Cleaners end up in the bay. Anything sprayed on a piling washes straight into the water.
+More on this in <a href="blog-diy-vs-professional-dock-cleaning.html">DIY vs. Professional Dock and Seawall Cleaning</a>.
+## How often pilings need it
+Pilings are usually cleaned on the same schedule as the rest of the dock. For most Tampa Bay homes that is every 6 to 12 months, depending on shade, water flow and how much growth your spot gets. Our post on <a href="blog-how-often-clean-dock-tampa-bay.html">how often to clean your dock in Tampa Bay</a> walks through how to pick your interval, and <a href="blog-marine-growth-seasons-tampa-bay.html">marine growth seasons in Tampa Bay</a> explains the timing. If you have a boat lift, the lift pilings collect growth too. See <a href="blog-barnacles-boat-lift-damage.html">How Barnacles Damage Your Boat Lift</a>.
+## Clean first, then protect
+Once pilings are clean you can see what you are working with. Sound wood pilings are good candidates for <a href="piling-wraps.html">piling wraps</a>, which help keep borers out. Wraps only go on clean pilings, so cleaning always comes first. Read <a href="blog-are-piling-wraps-worth-it.html">Are Piling Wraps Worth It?</a> before you decide.""",
+"faqs": [("Does cleaning damage wood pilings?", "Not when it is done right. The goal is to remove barnacles and oysters without gouging the wood. A pressure washer tip held too close can strip the surface."),
+         ("What part of the piling gets cleaned?", "We clean pilings from the cap down through the tidal zone, where wood pilings usually wear first, and our divers can clean and check them below the waterline."),
+         ("Should I wrap my pilings after cleaning?", "Wraps go on clean pilings and help protect sound wood from marine borers and rot. Whether they are worth it depends on the age and condition of the piling.")],
+},
 {
 "slug": "how-often-clean-dock-tampa-bay",
 "title": "How Often Should You Clean Your Dock in Tampa Bay?",
@@ -28,7 +68,8 @@ For most private docks in Pinellas, Hillsborough and Manatee counties, a profess
 ## Why regular cleaning is cheaper
 Light growth comes off fast. Heavy oyster clusters take time, and they often hide soft wood, rusted bolts and cracked caps. Catching those early turns a big repair into a small one. That is why we built our maintenance plans around set intervals instead of one time cleanups.
 ## The easiest way to find your interval
-Send us a short video of your dock, pilings and seawall. We will look at how much growth you have, how fast your spot tends to grow and recommend a schedule that fits your property and budget.""",
+Send us a short video of your dock, pilings and seawall. We will look at how much growth you have, how fast your spot tends to grow and recommend a schedule that fits your property and budget.
+Keep reading: <a href="blog-dock-piling-cleaning-guide.html">Dock Piling Cleaning in Tampa Bay: How It Works</a>.""",
 "faqs": [("How often should a dock be cleaned in Florida?", "Most Tampa Bay docks do best with cleaning every 6 to 12 months. Shaded canal docks often need it every 6 months."),
          ("When is the best time of year to clean a dock?", "Late spring, before hurricane season and before peak summer growth, is a great time. Many owners add a second cleaning in fall.")],
 },
@@ -55,7 +96,8 @@ On shaded dock boards and railings, mold and mildew create black and gray staini
 - Wear: growth on lifts and bunks scratches hulls and strains motors and cables.
 - Curb appeal: a clean wall and dock make a waterfront home look cared for.
 ## What to do about it
-A professional cleaning removes all of it down through the tidal zone, then a maintenance schedule keeps it from building back up. Text us a photo of your seawall and we will tell you what you have and what it takes to clean it.""",
+A professional cleaning removes all of it down through the tidal zone, then a maintenance schedule keeps it from building back up. Text us a photo of your seawall and we will tell you what you have and what it takes to clean it.
+Keep reading: <a href="blog-dock-piling-cleaning-guide.html">Dock Piling Cleaning in Tampa Bay: How It Works</a>.""",
 "faqs": [("Are barnacles bad for my seawall?", "Barnacles themselves rarely break a wall, but heavy barnacle and oyster growth hides cracks and joint failures that need attention."),
          ("Why do oysters grow on my seawall?", "Oysters settle on hard surfaces in the tidal zone, especially in warm, brackish canal water common across Tampa Bay.")],
 },
@@ -197,7 +239,8 @@ Growth traps salt water against metal parts. Bolts, brackets and beams can corro
 ## Keep your lift lowered less
 When possible, keep the lift raised when not in use. Cradles that sit in the water grow much faster.
 ## A simple maintenance rhythm
-Most lifts in Pinellas, Hillsborough and Manatee counties do well with cleaning every 6 to 12 months, often paired with a dock and piling cleaning on the same visit. Text us a video of your lift raised and lowered and we will quote it.""",
+Most lifts in Pinellas, Hillsborough and Manatee counties do well with cleaning every 6 to 12 months, often paired with a dock and piling cleaning on the same visit. Text us a video of your lift raised and lowered and we will quote it.
+Keep reading: <a href="blog-dock-piling-cleaning-guide.html">Dock Piling Cleaning in Tampa Bay: How It Works</a>.""",
 "faqs": [("Can barnacles damage my boat?", "Yes. Barnacles on bunks and guide posts can scratch gelcoat and tear bunk carpet."),
          ("How often should a boat lift be cleaned?", "Most Tampa Bay lifts need cleaning every 6 to 12 months, more often if cradles sit in the water.")],
 },
@@ -300,7 +343,8 @@ Heavy barnacle and oyster crust hides all of these signs. You cannot judge a pil
 - Clean pilings through the tidal zone so you can see their condition.
 - Wrap sound pilings to create a barrier against borers.
 - Repair or replace badly damaged pilings before they fail under load.
-Text us a video of your pilings at low tide and we will tell you what we see.""",
+Text us a video of your pilings at low tide and we will tell you what we see.
+Keep reading: <a href="blog-dock-piling-cleaning-guide.html">Dock Piling Cleaning in Tampa Bay: How It Works</a>.""",
 "faqs": [("What are marine borers?", "Marine borers are small organisms that tunnel into submerged wood and weaken dock pilings over time."),
          ("How can I protect my dock pilings?", "Keep pilings clean so damage is visible, wrap sound pilings and repair badly damaged ones.")],
 },
