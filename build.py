@@ -67,7 +67,7 @@ SERVICES = [
         "desc": "Dock cleaning in Pinellas, Hillsborough and Manatee counties. Barnacle and oyster removal from decking and framing. Text for a free video inspection.",
         "card": "We remove algae, mold, barnacles and marine growth from decking and framing",
         "h1": "Dock Cleaning in Pinellas, Hillsborough and Manatee Counties",
-        "lead": "Slick, green dock boards are a fall hazard and a sign that wood and fasteners are breaking down. Sea Dog Marine deep cleans wood and composite docks, removing algae, mold, mildew, bird droppings and marine growth so your dock is safe, clean and ready to use.",
+        "lead": "Slick, green dock boards are a fall hazard and a sign that wood and fasteners are breaking down. Sea Dog Marine deep cleans wood and composite docks, removing algae, mold, mildew, bird droppings and marine growth so your dock is safe, clean and ready to use. If boards are soft, cracked or loose, we also <a href=\"dock-repair.html\">repair and replace dock decking</a>.",
         "includes": ["Deck boards, walkways and stairs", "Fingers, T heads and platforms", "Cleats, bumpers and hardware", "Framing and stringers at the waterline", "Underwater piling cleaning by a diver", "Removal of algae, mold, mildew and growth", "Before and after photos of the work"],
         "why": "Growth holds moisture against wood and metal. Over time that means soft boards, rusted fasteners and a dock that has to be rebuilt years early. Regular cleaning lets you spot problems while they are still cheap to fix.",
         "faqs": [
@@ -97,7 +97,7 @@ SERVICES = [
         "desc": "Piling cleaning in Pinellas, Hillsborough and Manatee counties. Barnacle and oyster removal from wood and concrete pilings. Text for a free inspection.",
         "card": "Sea Dog Marine removes oysters, barnacles and algae from wood and concrete pilings",
         "h1": "Dock Piling Cleaning and Barnacle Removal",
-        "lead": "Pilings carry the full weight of your dock and lift. Barnacles and oysters add weight, trap moisture and hide rot and marine borer damage. We clean pilings from the cap down through the tidal zone, and our divers can clean and check them below the waterline, so you can see what condition they are really in.",
+        "lead": "Pilings carry the full weight of your dock and lift. Barnacles and oysters add weight, trap moisture and hide rot and marine borer damage. We clean pilings from the cap down through the tidal zone, and our divers can clean and check them below the waterline, so you can see what condition they are really in. If a piling needs repair after the growth comes off, see our <a href=\"dock-repair.html\">dock and piling repair</a> page.",
         "includes": ["Wood and concrete pilings", "Barnacle, oyster and algae removal", "Tidal zone cleaning", "Underwater cleaning and inspection by a diver", "Piling caps and tops", "Condition notes on soft spots or damage", "Ready for piling wraps if you choose"],
         "why": "The tidal zone is where pilings fail first. Cleaning it regularly, and wrapping pilings once they are clean, is the most affordable way to extend the life of a dock.",
         "faqs": [
@@ -142,12 +142,12 @@ SERVICES = [
         "desc": "Piling wraps in Tampa Bay, FL. Clean wood pilings first, then protect them from marine borers and rot. Text 727-699-4920 for a free video inspection.",
         "card": "Protect wood pilings from marine borers, rot and growth",
         "h1": "Piling Wraps and Dock Protection",
-        "lead": "Piling wraps seal wood pilings in the tidal zone, where marine borers, rot and growth do the most damage. Sea Dog Marine cleans each piling first, then installs protective wraps that help your dock last years longer.",
+        "lead": "Piling wraps seal wood pilings in the tidal zone, where marine borers, rot and growth do the most damage. Sea Dog Marine cleans each piling first, then installs protective wraps that help your dock last years longer. If a piling is already badly damaged, see our <a href=\"dock-repair.html\">dock and piling repair</a> page.",
         "includes": ["Full cleaning before wrapping", "Protective wrap installation through the tidal zone", "Wraps for dock and boat lift pilings", "Neat, secure, finished look", "Recommendations on which pilings need it most"],
         "why": "Replacing a piling is expensive and disruptive. Wrapping is a fraction of that cost and is one of the best investments a waterfront owner can make in dock longevity.",
         "faqs": [
             ("Do piling wraps really work?", "Wraps create a barrier that blocks marine borers and slows rot in the tidal zone, which is where wood pilings usually fail first."),
-            ("Can you wrap pilings that already have damage?", "We will assess each piling during the inspection. Sound pilings are great candidates. Pilings with heavy damage may need repair or replacement first."),
+            ("Can you wrap pilings that already have damage?", "We will assess each piling during the inspection. Sound pilings are great candidates. Pilings with heavy damage may need repair or replacement first. See our dock and piling repair page for that work."),
         ],
     },
     {
@@ -164,6 +164,56 @@ SERVICES = [
             ("Do you work with HOAs and property managers?", "Yes. We service community docks, marinas and multi home seawalls across Pinellas, Hillsborough and Manatee counties."),
             ("What is included in storm prep?", "We clean and inspect your dock, pilings, lift and seawall before storm season and document their condition with photos, which can help with insurance claims later."),
         ],
+    },
+
+    {
+        "slug": "dock-repair", "name": "Dock and Piling Repair", "img": "dock.jpg",
+        "title": "Dock, Piling and Marine Repair in Tampa Bay | Sea Dog Marine",
+        "desc": "Dock, piling and marine repair in Pinellas, Hillsborough and Manatee. Decking, wraps, zincs and dive work. Text 727-699-4920 for a free video inspection.",
+        "card": "Dock repair, decking, piling repair and wraps, plus zinc anodes, prop work and dive service.",
+        "h1": "Dock, Piling and Marine Repair in Pinellas, Hillsborough and Manatee Counties",
+        "lead": "Sea Dog Marine repairs docks, dock decking and pilings for waterfront homes in Pinellas, Hillsborough and Manatee counties. We also install piling wraps, replace zinc anodes, clean propellers in the water and provide full dive service on docks, pilings, seawalls and boats. Text a short video to 727-699-4920 for a free inspection and a price.",
+        "includes": [
+            "Dock repair",
+            "Dock decking repair and board replacement",
+            "Piling repair",
+            "Piling wraps",
+            "Zinc anode replacement",
+            "Propeller and running gear cleaning",
+            "Full dive service on docks, pilings, seawalls and boats",
+        ],
+        "why": "A cleaning shows the real condition of the wood, fasteners and concrete. When something needs more than a cleaning, we can often repair it on the same property, including boards, pilings and hardware. We are insured. Text a video and we will tell you plainly what we can handle.",
+        "faqs": [
+            ("Do you repair docks, decking and pilings?", "Yes. We repair docks, repair or replace dock boards, and repair pilings when they can still be saved. If a piling is too far gone, we will say so."),
+            ("Do you repair seawalls?", "No. During seawall cleaning we document what we see and let you know if anything looks like it needs attention, so you can plan that work with a seawall contractor."),
+            ("How do I get a price for repair work?", "Text a short video or photos of the dock, pilings or boat to 727-699-4920. We send back a recommendation and a price, usually the same day."),
+        ],
+        "extra": """
+<h2>Dock repair</h2>
+<p>Dock repair covers problems with the structure itself, not just the growth on it. That can include loose or failed hardware, damaged framing and other wear that shows up once the dock is clean. Send a short video and we will tell you what we can take care of.</p>
+<h2>Dock decking</h2>
+<p>We repair and replace dock boards when they are soft, cracked, loose or worn. The right approach depends on the boards you have, whether they are wood or composite. For routine cleaning of the walking surface, see our <a href="dock-cleaning.html">dock cleaning</a> page.</p>
+<h2>Piling repair</h2>
+<p>When a piling is damaged but can still be saved, we can repair it. If a piling is too far gone, wrapping it or making a small fix will not restore its strength, and we will say so. A <a href="piling-cleaning.html">piling cleaning</a> is often the first step, because growth hides soft wood, cracks and borer damage.</p>
+<h2>Piling wraps</h2>
+<p>Piling wraps go on clean, sound wood pilings to help protect them from marine borers, rot and growth. They are not a repair for a piling that has already lost its strength. Read more on our <a href="piling-wraps.html">piling and dock protection wraps</a> page.</p>
+<h2>Zinc anode replacement</h2>
+<p>A diver can inspect and replace worn zinc anodes on shafts, props, trim tabs and outdrives while the boat stays in the water at your dock or slip. See <a href="zinc-anode-replacement.html">zinc anode replacement</a> for what that visit includes.</p>
+<h2>Prop work</h2>
+<p>We clean propellers and running gear in the water at your dock, lift or slip. That is the prop work we do on site. If a blade looks dinged or bent, we will tell you. Straightening, welding and balancing are a prop shop job. Details are on our <a href="prop-cleaning.html">propeller cleaning</a> page.</p>
+<h2>Full dive service</h2>
+<p>Our divers work below the waterline on docks, pilings and seawalls, and on boats at the dock. That includes underwater cleaning and inspection of pilings and seawalls, plus hull cleaning, zinc anode replacement and propeller cleaning. See all of our <a href="dive-services.html">dive services</a>.</p>
+<h2>Related services</h2>
+<ul class="arealist">
+<li><a href="dock-cleaning.html">Dock cleaning</a></li>
+<li><a href="piling-cleaning.html">Piling cleaning</a></li>
+<li><a href="piling-wraps.html">Piling and dock protection wraps</a></li>
+<li><a href="zinc-anode-replacement.html">Zinc anode replacement</a></li>
+<li><a href="prop-cleaning.html">Propeller cleaning</a></li>
+<li><a href="dive-services.html">Dive services</a></li>
+<li><a href="free-video-inspection.html">Free video inspection</a></li>
+</ul>
+""",
     },
 ]
 
@@ -261,6 +311,7 @@ FAQ_HOME = [
     ("How does the free video inspection work?", "Text a short video or photos of your dock, seawall or lift to 727-699-4920. We review it and send back a recommendation and price, usually the same day, with no site visit needed to get started."),
     ("How much does dock or seawall cleaning cost?", "Price depends on size, amount of growth and access. Send a free video inspection by text to 727-699-4920 for a fast, accurate quote."),
     ("Do you offer recurring maintenance?", "Yes. We offer maintenance plans with scheduled cleanings, storm prep and photo reports for homeowners, HOAs, rentals and marinas."),
+    ("Do you repair docks and pilings?", "Yes. We repair docks, dock decking and pilings, and we install piling wraps. We also replace zinc anodes and clean propellers in the water. Text a short video to 727-699-4920 for a recommendation and a price."),
 ]
 
 # ------------------------------------------------------------------ helpers
@@ -309,16 +360,16 @@ def business_schema():
         "name": BIZ,
         "alternateName": "Sea Dog Marine Cleaning",
         "slogan": "Remove Growth. Restore. Protect.",
-        "description": "Sea Dog Marine, based in Indian Rocks Beach, provides professional dock cleaning, seawall cleaning, piling cleaning and barnacle removal, boat lift cleaning, ladder degrowth, piling wraps, waterfront maintenance plans and dive services (underwater cleaning and inspection of dock pilings and seawalls, in-water hull cleaning, zinc anode replacement and propeller cleaning) in Pinellas, Hillsborough and Manatee counties, Florida.",
+        "description": "Sea Dog Marine, based in Indian Rocks Beach, provides professional dock cleaning, seawall cleaning, piling cleaning and barnacle removal, dock and piling repair, dock decking repair, boat lift cleaning, ladder degrowth, piling wraps, waterfront maintenance plans and dive services (underwater cleaning and inspection of dock pilings and seawalls, in-water hull cleaning, zinc anode replacement and propeller cleaning) in Pinellas, Hillsborough and Manatee counties, Florida.",
         "url": SITE_URL + "/",
         "telephone": SCHEMA_PHONE,
         "image": SITE_URL + "/assets/og-flyer.jpg",
         "logo": SITE_URL + "/assets/logo.jpg",
         "address": {"@type": "PostalAddress", "addressRegion": "FL", "addressCountry": "US"},
         "areaServed": areas,
-        "knowsAbout": ["dock cleaning", "seawall cleaning", "barnacle removal", "oyster removal", "piling cleaning", "piling wraps", "boat lift cleaning", "marine growth removal", "storm preparation for docks", "hull cleaning", "boat bottom cleaning", "zinc anode replacement", "propeller cleaning"],
+        "knowsAbout": ["dock cleaning", "seawall cleaning", "barnacle removal", "oyster removal", "piling cleaning", "dock repair", "piling repair", "dock decking", "piling wraps", "boat lift cleaning", "marine growth removal", "storm preparation for docks", "hull cleaning", "boat bottom cleaning", "zinc anode replacement", "propeller cleaning"],
         "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": [ {"Mo":"Monday","Tu":"Tuesday","We":"Wednesday","Th":"Thursday","Fr":"Friday","Sa":"Saturday","Su":"Sunday"}[x] for x in h[0].split(",")], "opens": h[1], "closes": h[2]} for h in HOURS],
-        "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Marine Cleaning and Maintenance Services",
+        "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Marine Cleaning, Repair and Maintenance Services",
             "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": s["name"], "url": url(s["slug"] + ".html")}} for s in SERVICES]
             + [{"@type": "Offer", "price": "0", "priceCurrency": "USD", "itemOffered": {"@type": "Service", "name": "Free Video Inspection"}}]},
         "contactPoint": {"@type": "ContactPoint", "telephone": SCHEMA_PHONE, "contactType": "customer service", "areaServed": "US-FL", "availableLanguage": "English"},
@@ -406,7 +457,7 @@ def faq_html(faqs):
     return out + "</section>"
 
 NAV = [("Docks", "dock-cleaning.html"), ("Seawalls", "seawall-cleaning.html"), ("Pilings", "piling-cleaning.html"),
-       ("Boat Lifts", "boat-lift-cleaning.html"), ("Dive Services", "dive-services.html"), ("Areas", "service-areas.html"), ("Blog", "blog.html"), ("Free Inspection", "free-video-inspection.html")]
+       ("Repairs", "dock-repair.html"), ("Boat Lifts", "boat-lift-cleaning.html"), ("Dive Services", "dive-services.html"), ("Areas", "service-areas.html"), ("Blog", "blog.html"), ("Free Inspection", "free-video-inspection.html")]
 
 def cta_block():
     return f"""<section class="cta"><div class="wrap cta-in">
@@ -463,7 +514,7 @@ def page(fname, title, desc, body, schemas, og_img="assets/og-flyer.jpg", og_typ
 {cta_block()}
 </main>
 <footer class="ftr"><div class="wrap ftr-grid">
-<div><h3>{BIZ}</h3><p>Based in Indian Rocks Beach, serving Pinellas, Hillsborough and Manatee. Professional marine cleaning and maintenance for docks, seawalls, pilings, ladders and boat lifts.</p>
+<div><h3>{BIZ}</h3><p>Based in Indian Rocks Beach, serving Pinellas, Hillsborough and Manatee. Professional marine cleaning, repair and maintenance for docks, seawalls, pilings, ladders and boat lifts.</p>
 <p><b>Phone:</b> <a href="tel:{PHONE_E164}">{PHONE_DISPLAY}</a> (call or text){'<br><b>Email:</b> <a href="mailto:'+EMAIL+'">'+EMAIL+'</a>' if EMAIL else ''}</p><p><b>Hours:</b><br>{hours}</p></div>
 <div><h3>Services</h3><ul>{svc_links}<li><a href="free-video-inspection.html">Free Video Inspection</a></li></ul></div>
 <div><h3>Service Areas</h3><ul>{area_links}<li><a href="blog.html">Waterfront Maintenance Blog</a></li></ul></div>
@@ -807,6 +858,7 @@ SERVICE_GUIDES = {
     "hull-cleaning": ["marine-growth-seasons-tampa-bay", "barnacles-boat-lift-damage", "after-storm-dock-seawall-inspection"],
     "zinc-anode-replacement": ["barnacles-boat-lift-damage", "marine-growth-seasons-tampa-bay", "hurricane-prep-dock-seawall-checklist"],
     "prop-cleaning": ["marine-growth-seasons-tampa-bay", "barnacles-boat-lift-damage", "dock-piling-cleaning-guide"],
+    "dock-repair": ["wood-vs-composite-dock-florida", "marine-borers-dock-piling-rot", "are-piling-wraps-worth-it"],
 }
 # City pages rotate through the posts most useful to a waterfront homeowner, three at a time.
 CITY_GUIDE_POOL = ["how-often-clean-dock-tampa-bay", "dock-seawall-inspection-guide", "dock-piling-cleaning-guide",
@@ -858,7 +910,7 @@ home_body = f"""
 <div class="hero-txt">
 <p class="eyebrow">Tampa Bay Marine Cleaning and Maintenance</p>
 <h1>Dock, Seawall and Piling Cleaning in Pinellas, Hillsborough and Manatee Counties</h1>
-<p class="lead"><b>{BIZ}</b> removes algae, barnacles, oysters, mold and marine growth from docks, seawalls, pilings, ladders and boat lifts. We restore your waterfront and protect it so it lasts.</p>
+<p class="lead"><b>{BIZ}</b> removes algae, barnacles, oysters, mold and marine growth from docks, seawalls, pilings, ladders and boat lifts. We also repair docks, dock decking and pilings, and we wrap pilings, replace zinc anodes and clean props in the water.</p>
 <div class="hero-btns"><a class="btn red" href="sms:{PHONE_E164}">Text for a Free Video Inspection</a><a class="btn outline" href="tel:{PHONE_E164}">Call {PHONE_DISPLAY}</a></div>
 <ul class="checks"><li>Free video inspections</li><li>Before and after photos</li><li>Maintenance plans</li><li>Insured</li></ul>
 </div>
@@ -867,7 +919,7 @@ home_body = f"""
 
 <section class="wrap answer">
 <h2>What does {BIZ} do?</h2>
-<p>Based in Indian Rocks Beach, serving Pinellas, Hillsborough and Manatee. {BIZ} is a marine cleaning and maintenance company for waterfront property owners in those counties. Services include dock cleaning, seawall cleaning, dock piling cleaning and barnacle removal, boat lift cleaning, dock ladder degrowth, piling and dock protection wraps, storm prep and seasonal cleaning, recurring maintenance plans, and dive services including underwater cleaning and inspection of dock pilings and seawalls, in-water hull and boat bottom cleaning, zinc anode replacement and propeller cleaning. Customers can get a free video inspection by calling or texting {PHONE_DISPLAY}.</p>
+<p>Based in Indian Rocks Beach, serving Pinellas, Hillsborough and Manatee. {BIZ} is a marine cleaning and maintenance company for waterfront property owners in those counties. Services include dock cleaning, seawall cleaning, dock piling cleaning and barnacle removal, dock and piling repair, dock decking repair and board replacement, boat lift cleaning, dock ladder degrowth, piling and dock protection wraps, storm prep and seasonal cleaning, recurring maintenance plans, and dive services including underwater cleaning and inspection of dock pilings and seawalls, in-water hull and boat bottom cleaning, zinc anode replacement and propeller cleaning. Customers can get a free video inspection by calling or texting {PHONE_DISPLAY}.</p>
 </section>
 
 <section class="wrap"><h2 class="sec">Our Services</h2><div class="cards">{svc_cards}</div></section>
@@ -901,7 +953,7 @@ for s in SERVICES:
     if s.get("dive"):
         process = "".join(f"<li>{step}</li>" for step in s["process"])
         related = "".join(f'<li><a href="{o["slug"]}.html">{o["name"]}</a></li>' for o in DIVE_SERVICES if o is not s)
-        related += '<li><a href="dive-services.html">All dive services</a></li><li><a href="boat-lift-cleaning.html">Boat lift cleaning</a></li><li><a href="service-areas.html">Service areas</a></li><li><a href="free-video-inspection.html">Free video inspection</a></li>'
+        related += '<li><a href="dive-services.html">All dive services</a></li><li><a href="dock-repair.html">Dock and piling repair</a></li><li><a href="boat-lift-cleaning.html">Boat lift cleaning</a></li><li><a href="service-areas.html">Service areas</a></li><li><a href="free-video-inspection.html">Free video inspection</a></li>'
         city_links = "".join(f'<li><a href="{c["slug"]}.html">Dock, seawall and hull cleaning in {html.escape(c["name"])}</a></li>' for c in CITIES)
         crumb = f'<div class="wrap crumbs"><a href="index.html">Home</a> / <a href="dive-services.html">Dive Services</a> / <span>{s["name"]}</span></div>'
         crumb_ld = [("Home", "index.html"), ("Dive Services", "dive-services.html"), (s["name"], s["slug"] + ".html")]
@@ -917,9 +969,11 @@ for s in SERVICES:
     else:
         crumb = f'<div class="wrap crumbs"><a href="index.html">Home</a> / <span>{s["name"]}</span></div>'
         crumb_ld = [("Home", "index.html"), (s["name"], s["slug"] + ".html")]
+        extra = s.get("extra", "")
         middle = f"""
 <h2>What is included</h2><ul class="checks col">{''.join('<li>'+i+'</li>' for i in s['includes'])}</ul>
 <h2>Why it matters</h2><p>{s['why']}</p>
+{extra}
 <h2>Where we provide {s['name'].lower()}</h2><ul class="arealist">{areas}</ul>"""
     body = f"""
 {crumb}
@@ -1431,7 +1485,7 @@ def llms_link(fn):
 
 llms = f"""# {BIZ}
 
-> {BIZ} is a marine cleaning and maintenance company serving waterfront property owners in Pinellas, Hillsborough and Manatee counties, Florida (Tampa Bay). Call or text {PHONE_DISPLAY} for a free video inspection.
+> {BIZ} is a marine cleaning, repair and maintenance company serving waterfront property owners in Pinellas, Hillsborough and Manatee counties, Florida (Tampa Bay). Call or text {PHONE_DISPLAY} for a free video inspection.
 
 ## Key facts
 - Business name: {BIZ}
@@ -1440,6 +1494,7 @@ llms = f"""# {BIZ}
 - Service area: Pinellas County, Hillsborough County and Manatee County, Florida
 - Cities: {', '.join(sum([c['cities'] for c in COUNTIES.values()], []))}
 - Removes: algae, barnacles, oysters, mold and marine growth
+- Dock and piling repair: dock repair, dock decking repair and board replacement, piling repair and piling wraps, plus zinc anode replacement, propeller cleaning and full dive service
 - Dive services: underwater cleaning and inspection of dock pilings and seawalls, plus in-water hull and boat bottom cleaning, zinc anode replacement and propeller cleaning at the customer's dock, lift or slip
 - Free video inspections: text a video or photos for a same day quote
 - Hours: {'; '.join(h[3] for h in HOURS)}
