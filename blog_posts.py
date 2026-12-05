@@ -41,7 +41,7 @@ You can get a first look without a site visit. Here is how to shoot a useful vid
 - Text it to 727-699-4920 with your address or nearest city.
 We send back a recommendation and a price, usually the same day. More details are on the <a href="free-video-inspection.html">free video inspection page</a>.
 ## What you get back
-After a cleaning, you get photos and notes on what we saw, so you know which parts look fine, which to keep an eye on and which need a closer look. We can price anything we handle, like cleaning, <a href="piling-wraps.html">piling wraps</a> or a <a href="maintenance-plans.html">maintenance plan</a>.
+After a cleaning, you get photos and notes on what we saw, so you know which parts look fine, which to keep an eye on and which need a closer look. We can price anything we handle, like cleaning, <a href="dock-repair.html">dock and piling repair</a>, <a href="piling-wraps.html">piling wraps</a> or a <a href="maintenance-plans.html">maintenance plan</a>.
 ## What this is not
 This is a visual condition check, not a structural engineering evaluation. If we see signs of a serious problem, such as a leaning wall, soil washing out or a failing piling, we tell you plainly and recommend you have a licensed engineer or marine contractor evaluate it.
 ## When to get one
@@ -201,7 +201,7 @@ The section of a piling between low and high tide is wet, then dry, then wet aga
 - On boat lift pilings that carry heavy loads.
 - When you plan to keep the home for years and want the dock to last.
 ## When wraps may not be enough
-If a piling is already badly damaged, wrapping it will not restore strength. In that case it may need repair or replacement first. We check each piling during cleaning and let you know which are good candidates.
+If a piling is already badly damaged, wrapping it will not restore strength. In that case it may need <a href="dock-repair.html">piling repair</a> or replacement first. We check each piling during cleaning and let you know which are good candidates.
 ## Why cleaning comes first
 Wraps need to go on clean wood. We remove all barnacles, oysters and growth before installing so the wrap fits tight and does its job.
 ## The bottom line
@@ -393,7 +393,7 @@ Heavy barnacle and oyster crust hides all of these signs. You cannot judge a pil
 ## How to protect your pilings
 - Clean pilings through the tidal zone so you can see their condition.
 - Wrap sound pilings to create a barrier against borers.
-- Repair or replace badly damaged pilings before they fail under load.
+- <a href="dock-repair.html">Repair</a> or replace badly damaged pilings before they fail under load.
 Text us a video of your pilings at low tide and we will tell you what we see.
 Keep reading: <a href="blog-dock-piling-cleaning-guide.html">Dock Piling Cleaning in Tampa Bay: How It Works</a>.""",
 "faqs": [("What are marine borers?", "Marine borers are small organisms that tunnel into submerged wood and weaken dock pilings over time."),
