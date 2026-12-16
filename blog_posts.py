@@ -41,7 +41,7 @@ You can get a first look without a site visit. Here is how to shoot a useful vid
 - Text it to 727-699-4920 with your address or nearest city.
 We send back a recommendation and a price, usually the same day. More details are on the <a href="free-video-inspection.html">free video inspection page</a>.
 ## What you get back
-After a cleaning, you get photos and notes on what we saw, so you know which parts look fine, which to keep an eye on and which need a closer look. We can price anything we handle, like cleaning, <a href="dock-repair.html">dock and piling repair</a>, <a href="piling-wraps.html">piling wraps</a> or a <a href="maintenance-plans.html">maintenance plan</a>.
+After a cleaning, you get photos and notes on what we saw, so you know which parts look fine, which to keep an eye on and which need a closer look. We can price anything we handle, like cleaning, <a href="dock-repair.html">dock and piling care</a>, <a href="piling-wraps.html">piling wraps</a> or a <a href="maintenance-plans.html">maintenance plan</a>.
 ## What this is not
 This is a visual condition check, not a structural engineering evaluation. If we see signs of a serious problem, such as a leaning wall, soil washing out or a failing piling, we tell you plainly and recommend you have a licensed engineer or marine contractor evaluate it.
 ## When to get one
@@ -186,7 +186,7 @@ Keep reading: <a href="blog-dock-seawall-inspection-guide.html">What a Dock and 
 "slug": "are-piling-wraps-worth-it",
 "title": "Are Piling Wraps Worth It for Tampa Bay Docks?",
 "desc": "What piling wraps do, how they protect wood pilings from marine borers and rot, and when they make sense for waterfront homes in Pinellas, Hillsborough and Manatee.",
-"quick": "A piling wrap is a barrier around a wood piling in the tidal zone that blocks marine borers, slows rot and keeps barnacles and oysters off the wood. Wraps belong on pilings that are still sound, and they have to go on clean wood. A badly damaged piling may need repair or replacement first.",
+"quick": "A piling wrap is a barrier around a wood piling in the tidal zone that blocks marine borers, slows rot and keeps barnacles and oysters off the wood. Wraps belong on pilings that are still sound, and they have to go on clean wood. A badly damaged piling may need work or replacement before a wrap will help.",
 "published": "",
 "modified": "",
 "img": "after.jpg", "links": ["piling-wraps", "piling-cleaning"],
@@ -201,13 +201,13 @@ The section of a piling between low and high tide is wet, then dry, then wet aga
 - On boat lift pilings that carry heavy loads.
 - When you plan to keep the home for years and want the dock to last.
 ## When wraps may not be enough
-If a piling is already badly damaged, wrapping it will not restore strength. In that case it may need <a href="dock-repair.html">piling repair</a> or replacement first. We check each piling during cleaning and let you know which are good candidates.
+If a piling is already badly damaged, wrapping it will not bring its strength back. In that case it may need <a href="dock-repair.html">care</a> or replacement first. We check each piling during cleaning and let you know which are good candidates.
 ## Why cleaning comes first
 Wraps need to go on clean wood. We remove all barnacles, oysters and growth before installing so the wrap fits tight and does its job.
 ## The bottom line
 For most waterfront homes, cleaning and wrapping sound pilings is a small cost compared with replacing them. Text us a video of your dock and we will tell you which pilings would benefit.""",
 "faqs": [("What do piling wraps protect against?", "Wraps help protect wood pilings from marine borers, rot and direct marine growth in the tidal zone."),
-         ("Can damaged pilings be wrapped?", "Sound pilings are ideal. Heavily damaged pilings may need repair or replacement before wrapping.")],
+         ("Can damaged pilings be wrapped?", "Sound pilings are ideal. Heavily damaged pilings may need work or replacement before wrapping.")],
 },
 {
 "slug": "hurricane-prep-dock-seawall-checklist",
@@ -393,11 +393,11 @@ Heavy barnacle and oyster crust hides all of these signs. You cannot judge a pil
 ## How to protect your pilings
 - Clean pilings through the tidal zone so you can see their condition.
 - Wrap sound pilings to create a barrier against borers.
-- <a href="dock-repair.html">Repair</a> or replace badly damaged pilings before they fail under load.
+- Have badly damaged pilings <a href="dock-repair.html">looked after</a> or replaced before they fail under load.
 Text us a video of your pilings at low tide and we will tell you what we see.
 Keep reading: <a href="blog-dock-piling-cleaning-guide.html">Dock Piling Cleaning in Tampa Bay: How It Works</a>.""",
 "faqs": [("What are marine borers?", "Marine borers are small organisms that tunnel into submerged wood and weaken dock pilings over time."),
-         ("How can I protect my dock pilings?", "Keep pilings clean so damage is visible, wrap sound pilings and repair badly damaged ones.")],
+         ("How can I protect my dock pilings?", "Keep pilings clean so damage is visible, wrap sound pilings and have badly damaged ones looked after.")],
 },
 {
 "slug": "vacation-rental-seasonal-dock-maintenance",
